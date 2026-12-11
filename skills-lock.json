@@ -1,0 +1,96 @@
+{
+  "skills": {
+    "diagrid-activity-idempotency": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "82dc89389b026eb5cfaf5454fec253f44f57dc8cddbcd5c48c75fe6f38f2a7f7",
+      "skillPath": "skills/diagrid-activity-idempotency/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-agent-durability": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "b6e6fa09b748ccd3ddc446c31800ed1aefc8d30220746e9bfb52083837a30c44",
+      "skillPath": "skills/diagrid-agent-durability/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-app-tunnels": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "5620ed205630c02bb91de38cf4e3c51154b35a4cdd91e36cff91d234b615a2ad",
+      "skillPath": "skills/diagrid-app-tunnels/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-debug": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "419483cd15255a1e14477db558591da89aabc438d2e53eafdfd736cf6827a793",
+      "skillPath": "skills/diagrid-debug/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-deploy": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "b3428f2d76941b9e1daf9e0429d6047b79aefc3814926daa2c47b6659ac57db2",
+      "skillPath": "skills/diagrid-deploy/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-develop": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "11a7223d4bfc0a487cfd38019406012cd3268b6d2329de8f3ef55eff3c444ee2",
+      "skillPath": "skills/diagrid-develop/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-mcp-on-behalf-of": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "b617f88dedd84442af7e9c941342d8351f87b5cfd6f679adc97868b63857f077",
+      "skillPath": "skills/diagrid-mcp-on-behalf-of/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-migrate-temporal": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "30326fba310008a7255c128201c9ff367c7b2f6c22d03473589d9ea7efe32564",
+      "skillPath": "skills/diagrid-migrate-temporal/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-operate": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "9e68df0ede60245813dc2f2aa980fde80208eeea3273c0f7976e39134fc8ae0c",
+      "skillPath": "skills/diagrid-operate/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-setup": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "d44794bf44f2d9fecd30da87b78e0ca9e68ef569c50825ff152b691c7099095b",
+      "skillPath": "skills/diagrid-setup/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-workflow-determinism": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "d42ff2b5aa23e6bf002bcd8e3250ec875ac6c559f188195eaa72208ad37adb04",
+      "skillPath": "skills/diagrid-workflow-determinism/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-workflow-from-diagram": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "ebb114e0b60bc99f87df168b83647c6157034cd47012e8beb1286e1fe6c9afeb",
+      "skillPath": "skills/diagrid-workflow-from-diagram/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    },
+    "diagrid-workflow-scaffold": {
+      "commit": "d2a06b3f507d0648371ed01e8918aa6ed8a8370c",
+      "computedHash": "4df38ec8461249a141475f1599af1ad1613aa85a9c01350e32476fac964f8d1e",
+      "skillPath": "skills/diagrid-workflow-scaffold/SKILL.md",
+      "source": "diagridio/diagrid-ai",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

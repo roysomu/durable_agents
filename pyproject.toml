@@ -1,0 +1,8 @@
+[project]
+name = "partner-review-worker"
+version = "0.1.0"
+description = "Durable Partner Project Review workflow on Diagrid"
+requires-python = ">=3.10"
+dependencies = [
+    "dapr[workflow]>=1.19.0",
+]
